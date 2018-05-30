@@ -5,4 +5,4 @@ Issues ranging from the duration of a page load, to the RGB values of any button
 Initial attempts were made to implment Grunt in order to end-to-end testing, however time constraints made this unfeasible.
 
 ## Current Issues
-     An initial attempt was made to have end-to-end test coverage utilizing Grunt however, time constraints led to our testing team having to scrap that idea. This effort was made in order to facilitate testing with the Angular framework as testing with Protractor seems to break things.
+An initial attempt was made to have end-to-end test coverage utilizing Grunt however, time constraints led to our testing team having to scrap that idea. This effort was made in order to facilitate testing with the Angular framework as testing with Protractor seems to break things.
