@@ -3,6 +3,7 @@
 * Need consistent spacing from the navbar to dropdown on all pages
 * The alerts seem a bit in-your-face, taking up too much screen space or persisting too long
 * Implementation of charts should be more standard across all the components. Maybe a chart factory or something.
+* Implement front end e2e testing with Grunt (e2e testing with Protractor does not work well with the Angular framework)
 
 ## Home:
 * Clicking on bar-chart causes exceptions to arise, however they do not affect the data displayed.
