@@ -12,9 +12,20 @@ Protractor is an end-to-end test framework for Angular and AngularJS application
 Issues ranging from the duration of a page load, to the RGB values of any button can be tested utilizing Protractor.
 Initial attempts were made to utilize Grunt in order to end-to-end testing, however time constraints made this unfeasible.
 
-## Running Jasmine tests.
-In order to run the tests all you need to do is run _ng test_ from the command line.
+## Running Jasmine/Karma tests.
+In order to run the tests all you need to do is run _ng test_ from the command line. In order to get the code coverage _ng test -cc_ and the code coverage can be found in an html file in the coverage folder. In order to run more focused testing be sure to attach the letter 'f' to the describe method in the spec.ts file for the test suite you want to focus on. From the default test suite you might want to keep the 'should create component' test as it will test your constructor, specifically if you have a parameterized constructor. Do not push any tests with the letters 'f' or 'x' to force or exclude any tests to your development branches. All Caliber testing dependencies are consolidated in the caliber.test.module.ts. Include all dependencies there and import the module into your test.spec.ts file an inject dependencies as needed.
 
+## Running Jasmine/Protractor tests.
+In order to run protractor tests,use the command _ng e2e_. A faster version of this requires the creation of two terminals. One will run _ng serve_, the other _ng e2e -s false_.
 
+## Test Coverage
+* caliber-nav.component.ts : 100%
+* quality.component.ts :     86.67%
+* locations.component.ts :   75%
+* gambit-skill.service.ts :  100%
+* caliber.component.ts :     100%
+* question.filter.ts :       91.30%
+* question.component.ts :    73.03%
+* question.service.ts :      100%
 <br/><br/><br/>
 &copy; 2017 Revature. All rights reserved.
