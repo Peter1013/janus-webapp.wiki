@@ -42,7 +42,7 @@
 * Access to any endpoint must go through the url service which references environment.ts. This is used so we don't have to duplicate the endpoint and in order to create a single point of access. Zuul endpoint is declared in environment.ts and accessed through the url service.
 * A user needs the ability to assign multiple buckets to specific skill type and also assign weights to this relationship. The structure is in place and merely needs to be implemented on both the client and server sides.
 * Skill type does not allow bucket to be added to skill type.
-* Skill type should not be allowed.
+* Skill type should not be allowed to be duplicated.
 
 ## Trainers:
 
