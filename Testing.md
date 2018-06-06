@@ -7,7 +7,7 @@ In order to have the application scale, it is necessary that testing is implemen
 Jasmine is a testing framework that allows us to write tests that are entirely separate from our project code that can be run to make sure that any new changes to the Angular code do not cause the tests to fail. Karma is another testing framework that allows us to automatically run all of the Jasmine tests that are created in the project. Utilizing both Karma and Jasmine allows us to have a ready-to-run test suite that can help future programmers.
 
 Angular files and what was tested:  
-    Components: how the methods affects the component's variables/properties  
+    Components: how the methods affect the component's variables/properties  
     Services: do the services return the expected value (use of jasmine spies)  
     Pipes: does the method give the expected output
 
