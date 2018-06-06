@@ -8,7 +8,7 @@ Jasmine is a testing framework that allows us to write tests that are entirely s
 
 Angular files and what was tested:  
     Components: how the methods affect the component's variables/properties  
-    Services: do the services return the expected value (use of jasmine spies)  
+    Services: do the services/http request return the expected value (use of jasmine spies)  
     Pipes: does the method give the expected output
 
 ## Jasmine/Protractor Testing
